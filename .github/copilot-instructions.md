@@ -1,0 +1,6 @@
+- Build a simple Yoga instructor website using Next.js, TypeScript, Tailwind CSS, and App Router.
+- Include a homepage, about page, blog page, and contact page.
+- Store site content and image paths in `data/site.ts` so the instructor can update text and media without editing page logic.
+- Use placeholder image assets under `public/images/` that can be replaced later.
+- Keep the design clean and responsive with a calming color palette.
+- Provide startup instructions in `README.md`.

@@ -1,0 +1,7 @@
+<svg width="720" height="520" viewBox="0 0 720 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="520" rx="40" fill="#f0fdfa"/>
+  <ellipse cx="360" cy="260" rx="260" ry="180" fill="#a7f3d0" fill-opacity="0.3"/>
+  <path d="M220 280C240 200 320 170 380 210C440 250 490 240 520 280" stroke="#047857" stroke-width="16" stroke-linecap="round"/>
+  <path d="M240 340C290 300 330 300 380 340C420 370 470 360 510 320" stroke="#065f46" stroke-width="14" stroke-linecap="round"/>
+  <text x="360" y="420" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#065f46">Well-being</text>
+</svg>
