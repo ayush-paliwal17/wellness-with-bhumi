@@ -8,10 +8,10 @@ export default function ContactPage() {
         <div className="max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-600">Get in touch</p>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
-            Reach out to Sana for classes, events, or a wellness consultation.
+            Reach out to Bhumi for classes, events, or a wellness consultation.
           </h1>
           <p className="mt-6 text-base leading-8 text-slate-600 sm:text-lg">
-            Use the details below to send a quick message or connect on Instagram. Sana will reply as soon as possible and can help you choose the right session.
+            Use the details below to send a quick message or connect on Instagram. Bhumi will reply as soon as possible and can help you choose the right session.
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-3">
             <div className="rounded-3xl bg-slate-50 p-6">

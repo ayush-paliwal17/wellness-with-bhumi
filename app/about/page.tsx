@@ -7,12 +7,12 @@ export default function AboutPage() {
     <div className="mx-auto max-w-6xl px-6 py-10 lg:py-14">
       <section className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] items-center">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-600">About Sana</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-emerald-600">About Bhumi</p>
           <h1 className="mt-4 max-w-3xl text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
             Yoga and wellness guidance for every stage of your journey.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-            Sana offers warm, approachable yoga sessions that support your energy, focus and calm. Her style is gentle yet grounding, with practical tools for daily living and better rest.
+            Bhumi offers warm, approachable yoga sessions that support your energy, focus and calm. Her style is gentle yet grounding, with practical tools for daily living and better rest.
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             {features.map((feature) => (
@@ -40,7 +40,7 @@ export default function AboutPage() {
         <div className="rounded-[2rem] bg-slate-100 p-6 shadow-xl ring-1 ring-slate-200 sm:p-8">
           <Image
             src={site.aboutImage}
-            alt="About Sana Yoga"
+            alt="About Bhumi"
             width={680}
             height={460}
             className="rounded-[1.75rem] object-cover"
@@ -51,7 +51,7 @@ export default function AboutPage() {
         <div className="max-w-3xl">
           <h2 className="text-2xl font-semibold text-slate-900">What to expect</h2>
           <p className="mt-4 text-base leading-7 text-slate-600">
-            Each session is designed to help you move with ease, reduce tension and leave you feeling centered. Sana blends breathing practice, mindful movement, and small self-care habits you can use every day.
+            Each session is designed to help you move with ease, reduce tension and leave you feeling centered. Bhumi blends breathing practice, mindful movement, and small self-care habits you can use every day.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             <div className="rounded-3xl border border-slate-200 bg-emerald-50 p-5">

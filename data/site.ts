@@ -9,7 +9,7 @@ export interface BlogPost {
 }
 
 export const site = {
-  name: "Sana Yoga",
+  name: "Wellness with Bhumi",
   tagline: "Calm your body, center your mind, and enjoy your day.",
   description:
     "Private yoga coaching, meditation guidance, and wellness support for beginners and regular practitioners.",
@@ -19,11 +19,11 @@ export const site = {
 };
 
 export const contact = {
-  name: "Sana Patel",
+  name: "Bhumika Tiwari",
   phone: "(+1) 555-123-4567",
-  email: "hello@yogawithsana.com",
-  instagram: "@yogawithsana",
-  instagramUrl: "https://instagram.com/yogawithsana",
+  email: "hello@wellnesswithbhumi.com",
+  instagram: "@wellness.bhumi",
+  instagramUrl: "https://www.instagram.com/wellness.bhumi?igsh=MTh5cWo1eWtybHI5Ng==",
 };
 
 export const features = [

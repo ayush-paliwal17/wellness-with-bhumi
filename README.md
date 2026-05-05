@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# bhumi Yoga Website
+
+A simple, responsive yoga instructor website built with **Next.js**, **TypeScript**, **Tailwind CSS**, and the **App Router**.
+
+## Features
+
+- Homepage with hero section and quick contact access
+- About page describing the instructor and services
+- Blog page with post previews and full article pages
+- Contact page with phone, email, and Instagram details
+- Central content management via `data/site.ts`
+- Placeholder image assets in `public/images/`
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Update Content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Edit `data/site.ts` to change the instructor name, contact details, hero text, and blog posts. Use the `public/images/` folder for placeholder images.
 
-## Learn More
+For full project documentation, see `DOCUMENTATION.md`.
 
-To learn more about Next.js, take a look at the following resources:
+Environment variables can be defined in `.env.local`; a sample file is available at `.env.example`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `/` — Homepage
+- `/about` — About page
+- `/blog` — Blog list
+- `/blog/[slug]` — Individual blog article
+- `/contact` — Contact page
 
-## Deploy on Vercel
+## Build
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To create a production build:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+```
+
+## Deployment
+
+This project is ready to deploy on free hosting platforms such as **Vercel** or **Netlify**. Later, you can migrate to AWS if you want.
